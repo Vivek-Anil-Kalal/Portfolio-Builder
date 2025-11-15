@@ -1,0 +1,60 @@
+label {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.input-container {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 1rem;
+  align-items: center;
+}
+
+.chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background-color: rgb(39 39 42 / 1);
+  display: flex;
+  align-items: center;
+  padding: 0.6rem;
+  border-radius: 0.5rem;
+  margin-right: 0.3rem;
+}
+
+.chip span {
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.chip svg {
+  font-size: 1.5rem;
+  fill: #5d87cb;
+  cursor: pointer;
+  transition: fill 0.2s;
+}
+
+.chip svg:hover {
+  fill: #2857a3;
+  transition: all 0.2s;
+}
+
+input {
+  font-size: 1.6rem;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.error-message {
+  margin-top: 1rem;
+  color: red;
+}
+
+.chip-text-field{
+  @apply block outline-none flex-1 px-3 py-3 text-sm bg-zinc-800 rounded-xl ring-1 ring-inset ring-transparent transition-shadow hover:ring-zinc-50/5 focus:ring-sky-400 focus:ring-2
+}
